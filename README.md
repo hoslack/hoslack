@@ -9,7 +9,7 @@ My work spans from **AI chatbots**, **workflow automation**, to **alumni network
 - **AI & Automation**
   - Chatbots (Dialogflow, Amazon Lex, Twilio, ElevenLabs, n8n)  
   - Workflow automation (Power Automate, n8n)  
-  - Google Calendar & scheduling integrations  
+  - Google & scheduling integrations  
 
 - **Web & Software Development**
   - Frontend: React, Next.js, Angular, TailwindCSS, Zustand, shadcn/ui, ChakraUI, Ant Design, Material UI  
