@@ -5,7 +5,7 @@ My work spans from **AI chatbots**, **workflow automation**, to **networking pla
 
 ---
 
-## 💻 What I Work On
+## What I Work On
 - **AI & Automation**
   - Chatbots (Dialogflow, Amazon Lex, Twilio, ElevenLabs, n8n)  
   - Workflow automation (Power Automate, n8n)  
@@ -33,7 +33,7 @@ My work spans from **AI chatbots**, **workflow automation**, to **networking pla
 
 ---
 
-## ⚙️ Technologies & Tools
+## Technologies & Tools
 **Languages & Frameworks**  
 - TypeScript, JavaScript, Python, SQL  
 - React, Next.js, Angular, Node.js, Express, Django  
@@ -62,7 +62,7 @@ My work spans from **AI chatbots**, **workflow automation**, to **networking pla
 
 ---
 
-## 📌 Current Focus
+## Current Focus
 - Building **AI-powered chat scheduling assistants**  
 - Scaling the **Palmhouse Alumni Platform**  
 - Exploring **token-based event registration systems**  
@@ -71,6 +71,6 @@ My work spans from **AI chatbots**, **workflow automation**, to **networking pla
 
 ---
 
-## 🌍 Let's Connect
-- 💼 [LinkedIn](https://www.linkedin.com/in/hoslack-ochieng-763bb8b4)  
-- ✉️ [Email](mailto:hoslackochieng@gmail.com)  
+## Let's Connect
+-  [LinkedIn](https://www.linkedin.com/in/hoslack-ochieng-763bb8b4)  
+-  [Email](mailto:hoslackochieng@gmail.com)  
