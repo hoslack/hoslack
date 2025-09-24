@@ -1,7 +1,6 @@
 # Hi, I'm Hoslack  
 
-I’m a developer and problem-solver passionate about **AI, automation, and building digital solutions** that make life easier.  
-My work spans from **AI chatbots**, **workflow automation**, to **networking platforms**.  
+I’m a developer and problem-solver passionate about **building digital solutions** that make life easier.   
 
 ---
 
