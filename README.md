@@ -21,14 +21,7 @@ I’m a developer and problem-solver passionate about **building digital solutio
 - **Microsoft Ecosystem**
   - Power Automate (workflows, SharePoint forms)  
   - Power Apps (custom inspection forms with parent/child lists)  
-  - SharePoint integrations
-
-
-- **Alumni Systems**
-  - Designed a **Palmhouse Alumni Platform** with:
-    - Event registration & token-based payments  
-    - Alumni directory with profile pages  
-    - Admin dashboards with charts & data tables      
+  - SharePoint integrations    
 
 ---
 
@@ -63,8 +56,6 @@ I’m a developer and problem-solver passionate about **building digital solutio
 
 ## Current Focus
 - Building **AI-powered chat scheduling assistants**  
-- Scaling the **Palmhouse Alumni Platform**  
-- Exploring **token-based event registration systems**  
 - Developing **global automation solutions** with n8n  
 - Improving performance and developer productivity with **boilerplates & testing**  
 
