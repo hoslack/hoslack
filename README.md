@@ -5,11 +5,6 @@ I’m a developer and problem-solver passionate about **building digital solutio
 ---
 
 ## What I Work On
-- **AI & Automation**
-  - Chatbots (Dialogflow, Amazon Lex, Twilio, ElevenLabs, n8n)  
-  - Workflow automation (Power Automate, n8n)  
-  - Google & scheduling integrations  
-
 - **Web & Software Development**
   - Frontend: React, Next.js, Angular, TailwindCSS, Zustand, shadcn/ui, ChakraUI, Ant Design, Material UI  
   - Backend: Node.js, Express, Django  
@@ -17,7 +12,11 @@ I’m a developer and problem-solver passionate about **building digital solutio
   - State management & reusable component design  
   - Data visualization (Recharts, Chart.js, Matplotlib)
 
- 
+- **AI & Automation**
+  - Chatbots (Dialogflow, Amazon Lex, Twilio, ElevenLabs, n8n)  
+  - Workflow automation (Power Automate, n8n)  
+  - Google & scheduling integrations
+    
 - **Microsoft Ecosystem**
   - Power Automate (workflows, SharePoint forms)  
   - Power Apps (custom inspection forms with parent/child lists)  
@@ -28,7 +27,12 @@ I’m a developer and problem-solver passionate about **building digital solutio
 ## Technologies & Tools
 **Languages & Frameworks**  
 - TypeScript, JavaScript, Python, SQL  
-- React, Next.js, Angular, Node.js, Express, Django  
+- React, Next.js, Angular, Node.js, Express, Django
+
+**Frontend & UI**  
+- TailwindCSS, shadcn/ui, ChakraUI, Ant Design, Material UI  
+- Figma, responsive design, neobrutalism design  
+- Reusable UI component libraries 
 
 **Databases & Cloud**  
 - Postgres, MySQL, MongoDB, Firebase, Firestore  
@@ -41,12 +45,7 @@ I’m a developer and problem-solver passionate about **building digital solutio
 
 **Data & Visualization**  
 - Pandas, NumPy, Matplotlib, Recharts  
-- SciPy (sparse matrix handling)  
-
-**UI/UX & Design**  
-- TailwindCSS, shadcn/ui, ChakraUI, Ant Design, Material UI  
-- Figma, responsive design, neobrutalism design  
-- Reusable UI component libraries  
+- SciPy (sparse matrix handling)   
 
 **DevOps & Practices**  
 - Git, CI/CD, Agile methodologies  
