@@ -62,4 +62,3 @@ I’m a developer and problem-solver passionate about **building digital solutio
 
 ## Let's Connect
 -  [LinkedIn](https://www.linkedin.com/in/hoslack-ochieng-763bb8b4)  
--  [Email](mailto:hoslackochieng@gmail.com)  
